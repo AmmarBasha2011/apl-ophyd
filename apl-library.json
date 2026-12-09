@@ -1,20 +1,20 @@
 {
-  "name": "ophyd",
-  "package": "ophyd",
-  "version": "1.0.0",
-  "title": "مكتبة ophyd — مكتبة ophyd للغة APL للغة APL",
-  "description": "مكتبة ophyd للغة APL. كلمات عربية للغة APL تلف حزمة ophyd.",
-  "entry": "ophyd_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ophyd"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ophyd"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ophyd"
+ "name": "ophyd",
+ "package": "ophyd",
+ "version": "1.0.0",
+ "title": "مكتبة ophyd للغة APL",
+ "description": "مكتبة ophyd للغة APL. كلمات عربية للغة APL تلف حزمة ophyd.",
+ "entry": "ophyd_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ophyd"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ophyd"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ophyd"
 }
